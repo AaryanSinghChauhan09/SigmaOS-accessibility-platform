@@ -8,16 +8,16 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-accessibility-platform
 - **Description:** Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca
-- **Implementation:** Rust crate — 1 source file(s), ~84 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~179 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
+- **Last commit:** Implement accessibility-platform (AT-SPI2 audit: binaries, bus, toolkit flag) (4 hours ago)
 - **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
