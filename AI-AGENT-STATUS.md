@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 1 source file(s), ~84 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: mark consolidated into SigmaOS-accessibility (stub removal) (31 hours ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-accessibility-platform.git
-- **Unpushed commits:** 0
+- **Unpushed commits:** 2
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** component
