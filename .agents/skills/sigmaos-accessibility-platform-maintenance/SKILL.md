@@ -1,6 +1,6 @@
 ---
 name: sigmaos-accessibility-platform-maintenance
-description: Maintain SigmaOS-accessibility-platform (system): Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca
+description: "Maintain SigmaOS-accessibility-platform (system): Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca"
 ---
 
 # SigmaOS-accessibility-platform Maintenance & Parity Skill
