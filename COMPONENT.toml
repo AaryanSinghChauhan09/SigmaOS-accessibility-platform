@@ -7,7 +7,7 @@ description = "Accessibility platform: screen reader, magnifier, on-screen keybo
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-accessibility-platform"]
 depends_on = []
 
 [maturity]
