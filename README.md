@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-accessibility`
+
+Generated scaffold stub; working implementation already exists in SigmaOS-accessibility. Repo archived (reversible via unarchive).
+
 ## Next milestone
 
 Hardware and runtime integration
