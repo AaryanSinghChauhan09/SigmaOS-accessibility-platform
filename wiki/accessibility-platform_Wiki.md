@@ -4,7 +4,7 @@ Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-accessibility-platform`
 - **Maturity:** Implemented
 - **Language:** rust
 
