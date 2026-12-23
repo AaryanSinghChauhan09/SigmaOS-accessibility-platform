@@ -4,6 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 description = "Accessibility platform: screen reader, magnifier, on-screen keyboard, Orca"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
